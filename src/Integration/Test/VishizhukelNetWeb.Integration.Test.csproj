@@ -31,8 +31,8 @@
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
-    <PackageReference Include="Seoa" Version="2.0.2714.501" />
-    <PackageReference Include="VishnetIntegrationTestTools" Version="2.0.2714.550" />
+    <PackageReference Include="Seoa" Version="2.0.2716.463" />
+    <PackageReference Include="VishnetIntegrationTestTools" Version="2.0.2716.520" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\..\Test\VishizhukelNetWeb.Test.csproj" />
